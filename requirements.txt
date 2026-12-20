@@ -1,0 +1,7 @@
+streamlit>=1.40
+pandas
+numpy
+scikit-learn==1.6.1
+matplotlib
+plotly
+shap
